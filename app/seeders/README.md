@@ -1,0 +1,1 @@
+Add optional data seeders here. Run them with `npm run db:seed:all`; seeders add data and do not define the database schema.

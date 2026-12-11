@@ -1,0 +1,1 @@
+Add timestamped, reversible database schema changes here. Run them with `npm run db:migrate`; do not use automatic schema sync in production.
